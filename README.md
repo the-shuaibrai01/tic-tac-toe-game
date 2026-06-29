@@ -54,7 +54,8 @@ tic-tac-toe/
 > Add your screenshots inside a `screenshots` folder.
 
 ```html
-<img src="screenshots/game-preview.png" width="700">
+<img src="img width="887" height="821" alt="image" src="https://github.com/user-attachments/assets/627cab57-fb7a-4500-9016-3d684bea2e3b" />
+
 ```
 
 ---
